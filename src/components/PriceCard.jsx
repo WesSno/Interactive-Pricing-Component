@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 function Card() {
-  const discount = 0.25;
+  const discount = 0.75;
 
   const pricingOptions = [
     { views: "10K", amount: 8 },
